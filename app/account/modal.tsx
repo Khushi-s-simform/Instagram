@@ -7,13 +7,11 @@ export default function Modal() {
       <Text>Account Center</Text>
       <Button
         title="Password and Security"
-        onPress={() => router.navigate("/(settings)/(account)/AccountCenter")}
+        onPress={() => router.navigate("/account/AccountCenter")}
       />
       <Button
         title="Connected Experience"
-        onPress={() =>
-          router.navigate("/(settings)/(account)/ConnectedExperience")
-        }
+        onPress={() => router.navigate("/account/ConnectedExperience")}
       />
     </View>
   );

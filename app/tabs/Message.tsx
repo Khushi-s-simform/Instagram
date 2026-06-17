@@ -10,7 +10,7 @@ const Message = () => {
       style={{
         flex: 1,
       }}
-    >                                                                                               
+    >
       <View style={style.header}>
         <Text style={style.headerText}>Khushi </Text>
         <Ionicons
@@ -50,6 +50,7 @@ const style = StyleSheet.create({
     flexDirection: "row",
     backgroundColor: "#E6E6E6",
     borderRadius: 30,
+    alignItems: "center",
   },
   SearchBarText: {
     marginLeft: 5,

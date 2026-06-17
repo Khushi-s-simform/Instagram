@@ -203,7 +203,7 @@ const styles = StyleSheet.create({
     marginVertical: 8,
     paddingVertical: 12,
     paddingHorizontal: 10,
-    borderWidth: 1,
+
     elevation: 4,
   },
 

@@ -1,5 +1,5 @@
 import { StyleSheet } from "react-native";
-import { ThemeType } from "../theme /ThemeContext";
+import { ThemeType } from "../theme 18-49-52-731/ThemeContext";
 
 const getHeaderStyle = (theme: ThemeType) =>
   StyleSheet.create({

@@ -4,6 +4,7 @@ export default function RootLayout() {
     <Stack>
       <Stack.Screen name="Auth" />
       <Stack.Screen name="tabs" options={{ headerShown: false }} />
-    </Stack>
+{/*       <Stack.Screen name="settings/use" options={{ headerShown: false }} />
+ */}    </Stack>
   );
 }

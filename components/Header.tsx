@@ -4,7 +4,7 @@ import React from "react";
 import { Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
-import { useThemeContext } from "../theme /ThemeContext";
+import { useThemeContext } from "../theme 18-49-52-731/ThemeContext";
 import getHeaderStyle from "./HeaderStyle";
 
 type IconName = React.ComponentProps<typeof MaterialIcons>["name"];
@@ -40,11 +40,7 @@ export default function Header({
               onPress={() => router.back()}
               style={styles.iconButton}
             >
-              <MaterialIcons
-                name="arrow-back"
-                size={24}
-                color={theme.text}
-              />
+              <MaterialIcons name="arrow-back" size={24} color={theme.text} />
             </TouchableOpacity>
           )}
 
@@ -75,11 +71,7 @@ export default function Header({
               onPress={onPressRight}
               style={styles.iconButton}
             >
-              <MaterialIcons
-                name={rightIcon}
-                size={24}
-                color={theme.primary}
-              />
+              <MaterialIcons name={rightIcon} size={24} color={theme.primary} />
             </TouchableOpacity>
           )}
         </View>

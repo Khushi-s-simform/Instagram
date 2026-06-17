@@ -30,6 +30,7 @@ const style = StyleSheet.create({
     flexDirection: "row",
     backgroundColor: "#E6E6E6",
     borderRadius: 30,
+    alignItems: "center",
   },
   SearchBarText: {
     marginLeft: 5,

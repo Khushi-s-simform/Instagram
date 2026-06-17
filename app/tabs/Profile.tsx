@@ -32,13 +32,12 @@ const Profile = () => {
           name="at"
           size={30}
           color={"black"}
-          /*  onPress={() => router.navigate("/(add)/Add")} */
         />
         <Ionicons
           name="menu"
           size={30}
           color={"black"}
-           onPress={() => router.navigate("/(settings)/Settings")}
+           onPress={() => router.navigate("/settings/Settings")}
         />
       </View>
     </SafeAreaView>
@@ -50,8 +49,6 @@ const style = StyleSheet.create({
   header: {
     flexDirection: "row",
     justifyContent: "space-around",
-/*     padding: 5, */
-/*     backgroundColor: 'red', */
     alignItems:'center'
   },
   headerText: {

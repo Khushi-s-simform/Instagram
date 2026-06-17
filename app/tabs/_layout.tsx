@@ -3,13 +3,13 @@ import { Tabs } from "expo-router";
 
 export default function RootLayout() {
   return (
-    <Tabs>
+    <Tabs screenOptions={{tabBarActiveBackgroundColor:'#D463A5'}}>
       <Tabs.Screen
         name="Home"
         options={{
           tabBarShowLabel: false,
           headerShown: false,
-          tabBarIcon: () => <Ionicons name="home-outline" size={24} color={"black"} />,
+          tabBarIcon: () => <Ionicons name="home-outline" size={24} />,
         }}
       />
       <Tabs.Screen
@@ -17,7 +17,7 @@ export default function RootLayout() {
         options={{
           tabBarShowLabel: false,
           headerShown: false,
-          tabBarIcon: () => <Ionicons name="videocam-outline" size={24} color={"black"} />,
+          tabBarIcon: () => <Ionicons name="videocam-outline" size={24}  />,
         }}
       />
       <Tabs.Screen
@@ -25,7 +25,7 @@ export default function RootLayout() {
         options={{
           tabBarShowLabel: false,
           headerShown: false,
-          tabBarIcon: () => <Ionicons name="send-outline" size={24} color={"black"} />,
+          tabBarIcon: () => <Ionicons name="send-outline" size={24}/>,
         }}
       />
       <Tabs.Screen
@@ -33,7 +33,7 @@ export default function RootLayout() {
         options={{
           tabBarShowLabel: false,
           headerShown: false,
-          tabBarIcon: () => <Ionicons name="search" size={24} color={"black"} />,
+          tabBarIcon: () => <Ionicons name="search-outline" size={24}/>,
         }}
       />
       <Tabs.Screen
@@ -41,7 +41,7 @@ export default function RootLayout() {
         options={{
           tabBarShowLabel: false,
           headerShown: false,
-          tabBarIcon: () => <Ionicons name="person-outline" size={24} color={"black"} />,
+          tabBarIcon: () => <Ionicons name="person-outline" size={24} />,
         }}
       />
     </Tabs>
