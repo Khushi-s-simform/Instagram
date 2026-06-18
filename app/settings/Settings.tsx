@@ -6,7 +6,6 @@ import { Button, StyleSheet, Text, TextInput, View } from "react-native";
 const Settings = () => {
   return (
     <View>
-      {/* search bar */}
       <View style={style.SearchBar}>
         <Ionicons name="search-outline" size={24} color={"black"} />
         <TextInput placeholder="Search" style={style.SearchBarText} />
@@ -16,7 +15,7 @@ const Settings = () => {
         <Text> Your Account </Text>
         <Button
           title="Account center"
-          onPress={() => router.navigate("/account/modal")}
+          onPress={() => router.navigate("/settings/account/modal")}
         />
       </View>
 

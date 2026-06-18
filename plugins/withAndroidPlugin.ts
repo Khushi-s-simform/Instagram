@@ -1,10 +1,14 @@
 import { ConfigPlugin, withAndroidManifest } from "expo/config-plugins";
 
-const withAndroidPlugin: ConfigPlugin = (config) => {
+const withAndroidPlugin: ConfigPlugin<{ API_KEY: string }> = (
+  config,
+  props
+) => {
   // Define a custom message
   const message = "Hello world, from Expo plugin!";
 
   return withAndroidManifest(config, (config) => {
+    const apikey = process.env.API_KEY || props?.API_KEY;
     const mainApplication = config?.modResults?.manifest?.application?.[0];
 
     if (mainApplication) {
@@ -20,8 +24,13 @@ const withAndroidPlugin: ConfigPlugin = (config) => {
           "android:value": message,
         },
       });
+      mainApplication["meta-data"].push({
+        $: {
+          "android:name": "API_KEY",
+          "android:value": apikey,
+        },
+      });
     }
-
     return config;
   });
 };

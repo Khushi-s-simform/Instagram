@@ -65,7 +65,7 @@ const config: ExpoConfig = {
       },
     ],
 
-    ["./plugins/withPlugin.ts"],
+    ["./plugins/withPlugin.ts", { API_KEY: process.env.API_KEY }],
   ],
 
   experiments: {
